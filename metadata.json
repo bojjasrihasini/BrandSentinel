@@ -1,0 +1,6 @@
+{
+  "name": "BrandSentinel DRP - Social & App Store Impersonation Monitor",
+  "description": "Enterprise Digital Risk Protection (DRP) prototype detecting social media and mobile app store brand impersonation, lookalike domains, rogue publishers, and scam accounts with zero false positives on official assets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
